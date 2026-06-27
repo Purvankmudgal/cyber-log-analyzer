@@ -1,0 +1,19 @@
+timestamp,user,target_system,action,status,source_ip
+2026-06-20 07:10:00,admin1,server-app-01,login,success,10.10.1.5
+2026-06-20 07:12:00,admin1,server-db-01,login,success,10.10.1.5
+2026-06-20 07:14:00,admin1,server-web-01,login,success,10.10.1.5
+2026-06-20 09:10:00,analyst2,vault-01,login,failed,10.10.2.9
+2026-06-20 09:11:00,analyst2,vault-01,login,failed,10.10.2.9
+2026-06-20 09:12:00,analyst2,vault-01,login,failed,10.10.2.9
+2026-06-20 10:30:00,svc-backup,backup-node-01,login,success,10.10.3.7
+2026-06-20 13:20:00,admin3,server-app-02,login,success,10.10.5.1
+2026-06-20 13:28:00,admin3,server-db-03,login,success,10.10.5.1
+2026-06-20 13:35:00,admin3,server-web-04,login,success,10.10.5.1
+2026-06-20 21:15:00,rootops,prod-vault-01,login,success,10.10.9.10
+2026-06-21 06:55:00,rootops,prod-vault-02,login,success,10.10.9.10
+2026-06-21 11:45:00,analyst5,server-app-03,login,failed,10.10.4.4
+2026-06-21 11:47:00,analyst5,server-app-03,login,failed,10.10.4.4
+2026-06-21 11:49:00,analyst5,server-app-03,login,failed,10.10.4.4
+2026-06-21 14:10:00,admin8,server-api-01,login,success,10.10.8.8
+2026-06-21 14:18:00,admin8,server-cache-01,login,success,10.10.8.8
+2026-06-21 14:27:00,admin8,server-auth-01,login,success,10.10.8.8
