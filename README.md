@@ -50,4 +50,4 @@ python src/analyze_logs.py
 - `output/user_summary.csv` — user-level suspicious activity summary
 
 ## Resume / LinkedIn Description
-Built a Python-based privileged access log analyzer to detect failed login patterns, off-hours access, and abnormal multi-system access behavior from security logs using pandas.
+Built a Python-based privileged access log analyzer to detect failed login patterns, off-hours access, and abnormal multi-system access behavior from security logs using pandas
